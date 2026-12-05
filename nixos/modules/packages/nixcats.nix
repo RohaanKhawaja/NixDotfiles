@@ -133,11 +133,9 @@
 
         (pkgs.vimUtils.buildVimPlugin {
           name = "org-super-agenda-nvim";
-          src = pkgs.fetchFromGitHub {
-            owner = "hamidi-dev";
-            repo = "org-super-agenda.nvim";
-            rev = "main";
-            sha256 = "sha256-dBKG6TQ9Fd/jZGk0j4DQEHoF29VjpUT0gpAIDDJ/E8k=";
+          src = builtins.fetchGit {
+            url = "https://github.com/hamidi-dev/org-super-agenda.nvim";
+            ref = "main";
           };
         })
 
