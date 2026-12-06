@@ -326,6 +326,10 @@ recent-windows {
         Alt+Shift+Tab   { previous-window scope="workspace"; }
         Alt+grave       { next-window      filter="app-id" scope="all"; }
         Alt+Shift+grave { previous-window filter="app-id" scope="all"; }
+        Alt+CTRL+Tab         { next-window scope="output"; }
+        Alt+CTRL+Shift+Tab   { previous-window scope="output"; }
+        Alt+Mod+Tab         { next-window scope="all";}
+        Alt+Mod+Shift+Tab   { previous-window scope="all"; }
 
         // Mod+Tab         { next-window; }
         // Mod+Shift+Tab   { previous-window; }
