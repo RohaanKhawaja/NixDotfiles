@@ -1,39 +1,54 @@
-# Rohaan's NixOS Config - Dank Material Shell specific settings
+# Rohaan's NixOS Config - Dux Shell (formerly Dank Material Shell) settings
 
-{ config, pkgs, ...}:
+{ config, pkgs, lib, ...}:
 
 let
-  unstable = import (builtins.fetchTarball {
-    url    = "https://github.com/NixOS/nixpkgs/archive/e8be7818e19ada32105a8af937a6a473b38167ca.tar.gz";
-    sha256 = "06sil8mb0psrx1x49yfrxxr7sd6fqjz77amyx7bhr7rp3216gpyh";
-  }) { config = config.nixpkgs.config; };
+  unstableSrc = builtins.fetchTarball {
+    url    = "https://github.com/NixOS/nixpkgs/archive/c555305170f8bdcc9d420912c04cdf3d6d61d08c.tar.gz";
+    sha256 = "0ansxaygwmb5mbqp52ljnzpb82sg54jl8z5vvjfa9ba62l50yqrz";
+  };
+  unstable = import unstableSrc { config = config.nixpkgs.config; };
 in
 
 {
-  # Enable DMS and modules
-  programs.dms-shell = {
+  # Use the unstable Dux modules in place of the 26.05 DMS ones
+  disabledModules = [
+    "programs/wayland/dms-shell.nix"
+    "services/display-managers/dms-greeter.nix"
+    "programs/dsearch.nix"
+  ];
+
+  imports = [
+    "${unstableSrc}/nixos/modules/programs/wayland/dux-shell.nix"
+    "${unstableSrc}/nixos/modules/services/display-managers/dux-greeter.nix"
+    "${unstableSrc}/nixos/modules/programs/dux-search.nix"
+  ];
+
+  # The unstable modules default to pkgs.dux-*, which 26.05 lacks, so supply them
+  nixpkgs.overlays = [
+    (final: prev: {
+      dux-shell   = unstable.dux-shell;
+      dux-greeter = unstable.dux-greeter;
+      dux-search  = unstable.dux-search;
+      dux-gop     = unstable.dux-gop;
+    })
+  ];
+
+  # Enable Dux Shell
+  programs.dux-shell = {
     enable = true;
-    package = unstable.dms-shell;
 
     systemd = {
       enable = true;
       restartIfChanged = true;
     };
-
-    # Core features
-    enableSystemMonitoring = true; 	# System monitoring widgets
-    enableVPN = true; 			# VPN management widget
-    enableDynamicTheming = true;	# Wallpaper-based theming
-    enableAudioWavelength = true; 	# Audio visualiser (cava)
-    enableCalendarEvents = true; 	# Calender integration (khal)
-    enableClipboardPaste = true; 	# Clipboard history pasting (wtype)
   };
 
-  # Enable DankSearch
-  programs.dsearch.enable = true;
+  # Enable Dux Search
+  programs.dux-search.enable = true;
 
-  # Enable Dank Greeter
-  services.displayManager.dms-greeter = {
+  # Enable Dux Greeter
+  services.displayManager.dux-greeter = {
     enable = true;
     compositor.name = config.myConfig.desktop;
     configHome = config.myConfig.homeDir;

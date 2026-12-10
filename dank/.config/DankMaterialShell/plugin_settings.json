@@ -87,14 +87,14 @@
   "bongoCat": {
     "enabled": true,
     "catColorMode": "primary",
-    "catSizePercent": 83,
+    "catSizePercent": 95,
     "enableBlinking": true,
     "soundEnabled": false,
     "showMetrics": true,
     "soundProfile": "bongo",
     "mouseEnabled": true,
     "metricsInBar": true,
-    "catYOffset": 3,
+    "catYOffset": 1,
     "showHints": true
   },
   "emojiLauncher": {

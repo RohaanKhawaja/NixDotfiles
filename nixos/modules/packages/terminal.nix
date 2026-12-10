@@ -50,7 +50,7 @@ in
     powertop                  # Power Consumption Monitor
     discordo                  # Client for Discord
     #tdf                      # PDF Viewer (current version broken in tmux)
-    img-cat                   # Image Viewer
+    imv                       # Image Viewer
     yazi                      # File Manager
     cmus                      # Music Player
     visidata                  # Spreadsheet editor

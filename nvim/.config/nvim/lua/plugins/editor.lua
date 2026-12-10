@@ -1,6 +1,7 @@
 -- Fuzzy finder
 local telescope = require("telescope")
 local builtin = require("telescope.builtin")
+local actions = require("telescope.actions")
 
 telescope.setup({
   defaults = {
@@ -11,6 +12,16 @@ telescope.setup({
     layout_config = {
       prompt_position = "top",
       preview_width = 0.55,
+    },
+    mappings = {
+      i = {
+        ["<C-j>"] = actions.move_selection_next,
+        ["<C-k>"] = actions.move_selection_previous,
+      },
+      n = {
+        ["<C-j>"] = actions.move_selection_next,
+        ["<C-k>"] = actions.move_selection_previous,
+      },
     },
   },
   pickers = {

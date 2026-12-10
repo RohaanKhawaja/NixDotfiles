@@ -82,3 +82,32 @@ vim.lsp.config('tinymist', {
   },
 })
 vim.lsp.enable('tinymist')
+
+-- Diagnostics and LSP toggles
+vim.keymap.set("n", "<Leader>lt", function()
+  local on = not vim.diagnostic.is_enabled()
+  vim.diagnostic.enable(on)
+  vim.notify("Diagnostics (global): " .. (on and "on" or "off"))
+end, { desc = "Toggle diagnostics (global)" })
+
+vim.keymap.set("n", "<Leader>lb", function()
+  local buf = vim.api.nvim_get_current_buf()
+  local on = not vim.diagnostic.is_enabled({ bufnr = buf })
+  vim.diagnostic.enable(on, { bufnr = buf })
+  vim.notify("Diagnostics (buffer): " .. (on and "on" or "off"))
+end, { desc = "Toggle diagnostics (buffer)" })
+
+vim.keymap.set("n", "<Leader>lT", function()
+  local clients = vim.lsp.get_clients({ bufnr = 0 })
+  if #clients > 0 then
+    for _, c in ipairs(clients) do
+      c:stop()
+    end
+    vim.notify("LSP stopped (buffer)")
+  else
+    -- Servers are still enabled, so reloading re-fires FileType and they reattach
+    vim.cmd("silent! write")
+    vim.cmd("silent! edit")
+    vim.notify("LSP started (buffer)")
+  end
+end, { desc = "Toggle LSP (buffer)" })

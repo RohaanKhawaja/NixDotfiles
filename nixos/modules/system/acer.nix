@@ -39,6 +39,6 @@
   fileSystems."/mnt/shared" = {
     device  = "/dev/disk/by-label/shared";
     fsType  = "ntfs3";
-    options = [ "uid=1000" "gid=100" "umask=0000" "rw" "exec" ];
+    options = [ "uid=1000" "gid=100" "umask=0000" "rw" "exec" "nofail" "x-systemd.device-timeout=5s"];
   };
 }

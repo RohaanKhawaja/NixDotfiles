@@ -99,6 +99,26 @@ catdir() {
 fdir() {
   mkdir -p "$1" && cd "$1"
 }
+
+function fimg() {
+  local files imgs pdfs
+  files=$(find "${1:-.}" -type f \( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' \
+      -o -iname '*.gif' -o -iname '*.webp' -o -iname '*.svg' -o -iname '*.bmp' \
+      -o -iname '*.tiff' -o -iname '*.avif' -o -iname '*.pdf' \) \
+    | fzf -m --preview '
+        case {} in
+          *.[pP][dD][fF]) pdftoppm -png -singlefile -r 60 {} - | chafa -s ${FZF_PREVIEW_COLUMNS}x${FZF_PREVIEW_LINES} ;;
+          *) chafa -s ${FZF_PREVIEW_COLUMNS}x${FZF_PREVIEW_LINES} {} ;;
+        esac')
+  [ -z "$files" ] && return
+
+  imgs=$(printf '%s\n' "$files" | grep -iv '\.pdf$')
+  pdfs=$(printf '%s\n' "$files" | grep -i '\.pdf$')
+
+  [ -n "$imgs" ] && printf '%s\n' "$imgs" | xargs -d '\n' imv
+  [ -n "$pdfs" ] && printf '%s\n' "$pdfs" | xargs -d '\n' -n1 tdf
+}
+
 # Org quick access
 alias oi="nvim ~/Documents/org/inbox.org"
 alias ot="nvim ~/Documents/org/tasks.org"
