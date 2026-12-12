@@ -7,29 +7,29 @@
     },
     "calculator": {
       "repo": "https://github.com/rochacbruno/DankCalculator",
-      "commit": "1db5865419a40a33171a475855a59e0b8bf7187f"
+      "commit": "de63b2a40b823d6c08fb17dcf772251cf697e1e6"
     },
     "commandRunner": {
       "repo": "https://github.com/devnullvoid/dms-command-runner",
-      "commit": "5c2cab404335ceb96c60cf9e97a9682994209cd4"
+      "commit": "15975a120e36788b072bfee43ebe3edff1502f4f"
     },
     "dankGifSearch": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankGifSearch",
-      "commit": "6fc7f25bfb24f93b6488fb8a36ed67b5f242abdb"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dankKDEConnect": {
       "repo": "https://github.com/AvengeMedia/dms-plugins",
       "path": "DankKDEConnect",
-      "commit": "6fc7f25bfb24f93b6488fb8a36ed67b5f242abdb"
+      "commit": "f1a7714d97cca1da09d08ab488499a8d8a23794c"
     },
     "dmsThemeSync": {
       "repo": "https://github.com/arqueon/dms-theme-sync",
-      "commit": "c73dbcc4f50957a73e7194acfe2aaa9dae9d32b6"
+      "commit": "ade764768a503428c279252e33857efa22e0aa3a"
     },
     "emojiLauncher": {
       "repo": "https://github.com/devnullvoid/dms-emoji-launcher",
-      "commit": "8ff394e3ddfcb2fd755ed2e7b4c6f01f3e26e596"
+      "commit": "cd7bbba76c0d9b8da65337de5125659846e1ce5c"
     },
     "enderPulse": {
       "repo": "https://github.com/iquantecho/enderpulse",
@@ -37,11 +37,11 @@
     },
     "fdSearch": {
       "repo": "https://codeberg.org/massimopavoni/DankFdSearch",
-      "commit": "74e984fe30c5a9daf0a29b167212653fb7971e4c"
+      "commit": "ba6e61fdb632f3ba742a4d9f3e65b4adde7d88d5"
     },
     "niriWindows": {
       "repo": "https://github.com/rochacbruno/DankNiriWindows",
-      "commit": "f2c0b0fc0325e3299257cc5d1895069a3d49247f"
+      "commit": "92855e83c70ba8f5134b3c56fae5b97d0ae7587f"
     },
     "powerOptions": {
       "repo": "https://github.com/Nazahim/PowerOptions",
@@ -49,15 +49,15 @@
     },
     "volumeMixer": {
       "repo": "https://github.com/cwelsys/dms-volume-mixer",
-      "commit": "353e00b659a16df07105b16c8790e6b526743471"
+      "commit": "ca4239e7ab200f505fcd2923df44ff20cae01c1c"
     },
     "wallpaperCarousel": {
       "repo": "https://github.com/motor-dev/wallpaperCarousel",
-      "commit": "c08fbb92c39d4d778bb08e520cfd96e395594440"
+      "commit": "0ed803b40736359d3b32aa9cd3aaf342b3695759"
     },
     "webSearch": {
       "repo": "https://github.com/devnullvoid/dms-web-search",
-      "commit": "821f5b437ea96739ce1cbc85ce324fb55e8884bb"
+      "commit": "b4af103bb915c90eeb28a50de27389e461355a23"
     }
   }
 }

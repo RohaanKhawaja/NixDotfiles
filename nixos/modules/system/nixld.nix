@@ -40,6 +40,11 @@
       libsm
       libxkbcommon
       libxtst
+      libxcomposite
+      libxdamage
+      libxscrnsaver
+      libxshmfence
+      libgbm
 
       # Fonts
       fontconfig
@@ -63,6 +68,7 @@
       openssl
       libdrm
       wayland
+      pam
 
       # Audio
       alsa-lib

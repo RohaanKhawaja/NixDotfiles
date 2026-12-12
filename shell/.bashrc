@@ -120,12 +120,12 @@ function fimg() {
 }
 
 # Org quick access
-alias oi="nvim ~/Documents/org/inbox.org"
-alias ot="nvim ~/Documents/org/tasks.org"
-alias oj="nvim ~/Documents/org/journal.org"
-alias on="nvim ~/Documents/org/notes/"
-alias org="nvim ~/Documents/org/"
-alias todo='bat ~/Documents/org/tasks.org'
+alias oi="nvim /mnt/shared/Documents/org/inbox.org"
+alias ot="nvim /mnt/shared/Documents/org/tasks.org"
+alias oj="nvim /mnt/shared/Documents/org/journal.org"
+alias on="nvim /mnt/shared/Documents/org/notes/"
+alias org="nvim /mnt/shared/Documents/org/"
+alias todo='bat /mnt/shared/Documents/org/tasks.org'
 
 # FZF Colour Scheme
 export FZF_DEFAULT_OPTS='--color=fg:#f8f8f2,bg:#282a36,hl:#bd93f9 --color=fg+:#f8f8f2,bg+:#44475a,hl+:#bd93f9 --color=info:#ffb86c,prompt:#50fa7b,pointer:#ff79c6 --color=marker:#ff79c6,spinner:#ffb86c,header:#6272a4'
