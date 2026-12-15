@@ -374,8 +374,8 @@
   "matugenTemplateNiri": true,
   "matugenTemplateHyprland": true,
   "matugenTemplateMangowc": true,
-  "matugenTemplateQt5ct": true,
-  "matugenTemplateQt6ct": true,
+  "matugenTemplateQt5ct": false,
+  "matugenTemplateQt6ct": false,
   "matugenTemplateFirefox": true,
   "matugenTemplatePywalfox": true,
   "matugenTemplateZenBrowser": true,
@@ -1022,7 +1022,8 @@
   ],
   "dashOptions": {
     "media": {
-      "albumArtAccent": false
+      "artStyle": "disc",
+      "animatedArt": true
     }
   },
   "dmsWindowsFloatingSeeded": [
@@ -1077,6 +1078,32 @@
       "h": 2,
       "col": 2,
       "row": 2
+    }
+  ],
+  "mediaLyricsProviders": [
+    {
+      "id": "betterlyrics",
+      "enabled": true
+    },
+    {
+      "id": "youtubemusic",
+      "enabled": true
+    },
+    {
+      "id": "unison",
+      "enabled": true
+    },
+    {
+      "id": "lyricsplus",
+      "enabled": true
+    },
+    {
+      "id": "kugou",
+      "enabled": true
+    },
+    {
+      "id": "lrclib",
+      "enabled": true
     }
   ]
 }

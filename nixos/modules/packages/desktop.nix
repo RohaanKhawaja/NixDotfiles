@@ -16,7 +16,16 @@
     pear-desktop              # Youtube Music Client
     vlc                       # Media Player
     mpv                       # Media Player
-    lollypop                  # Music Playeer
+    (symlinkJoin {
+      name = "strawberry-qt6ct";
+      paths = [ strawberry ];
+      nativeBuildInputs = [ makeWrapper ];
+      postBuild = ''
+        wrapProgram $out/bin/strawberry \
+          --set QT_QPA_PLATFORMTHEME qt6ct \
+          --unset QT_STYLE_OVERRIDE
+      '';
+    })
 
     # Terminal Emulator
     kitty

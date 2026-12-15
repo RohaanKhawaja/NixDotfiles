@@ -22,6 +22,8 @@
     openrazer-daemon          # Razer Peripheral helper
     jmtpfs                    # MPT USB file transfer for Android phones
     exfatprogs                # ExFAT utils
+    mpris-scrobbler           # Scrobbler for MPRIS players
+    mprisence                 # Discord Rich Presence for MPRIS players
   ];
 
 }

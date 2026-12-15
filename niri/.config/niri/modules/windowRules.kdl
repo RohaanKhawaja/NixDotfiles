@@ -8,7 +8,7 @@ window-rule {
     match app-id="com.danklinux.dms"
     match app-id="vesktop"
     match app-id="org.gnome.Rhythmbox3"
-    match app-id="lollypop"
+    match app-id="strawberry"
     match title="Settings"
     match title="New Tab"
     // match app-id="libreoffice-writer" (can't make my mind up on if it looks good or not)
