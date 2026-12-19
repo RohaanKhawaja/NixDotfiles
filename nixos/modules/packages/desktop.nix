@@ -64,6 +64,7 @@
     gimp                      # Image Manipulation
     audacity                  # Audio Recording
     obs-studio                # Screen Recording/Streaming
+    snapshot                  # Camera App
 
   # KDE Packages
   ] ++ (with pkgs.kdePackages; [
