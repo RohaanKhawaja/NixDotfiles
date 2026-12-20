@@ -9,6 +9,10 @@
   # Enable Flatpaks
   services.flatpak.enable = true;
 
+  nixpkgs.config.permittedInsecurePackages = [
+    "cloud-hypervisor-53.1"
+  ];
+
   imports =
     [
       ./defaults.nix          # Default apps
