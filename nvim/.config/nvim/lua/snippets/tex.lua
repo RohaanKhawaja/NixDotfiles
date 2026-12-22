@@ -330,6 +330,18 @@ ls.snippets.tex = vim.list_extend(ls.snippets.tex, {
     ls.text_node({" / "}),
     ls.insert_node(2),
   }),
+  -- Underline
+  ls.snippet("ul", {
+    ls.text_node({"\\underline{"}),
+    ls.insert_node(1),
+    ls.text_node({"}"}),
+  }),
+  -- Hat
+  ls.snippet("hat", {
+    ls.text_node({"\\hat{"}),
+    ls.insert_node(1),
+    ls.text_node({"}"})
+  }),
 })
 
 -- Prioritise custom snippets
