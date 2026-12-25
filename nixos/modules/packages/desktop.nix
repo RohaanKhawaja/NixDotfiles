@@ -58,7 +58,7 @@
     kicad                     # Circuit & PCB Design Suite
     freecad                   # General CAD
     openscad                  # Parametric CAD Software
-    # ltspice                   # Circuit Simulation
+    # ltspice                   # Circuit Simulation (has build issues)
     drawio                    # Flowcharts and Diagrams
     inkscape                  # Vector Graphics Editor
     gimp                      # Image Manipulation
@@ -72,6 +72,7 @@
     kdeconnect-kde            # Phone-PC Sync
     ark                       # File Archiver
     gwenview                  # Image Viewer
+    qrca                      # QR Code Scanning
   ]);
 
   # Enable for better file system navigation in GUI apps
