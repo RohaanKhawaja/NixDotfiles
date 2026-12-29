@@ -23,6 +23,8 @@
       ./gaming.nix            # Steam, Launchers & Emulators
       ./fonts.nix             # Font Packages
       ./desktop.nix           # Universal Desktop Applications
+
+      ./matlab.nix           # Matlab
     ];
 
 }
