@@ -7,11 +7,10 @@ window-rule {
     match app-id="com.github.th_ch.youtube_music"
     match app-id="com.danklinux.dms"
     match app-id="vesktop"
-    match app-id="org.gnome.Rhythmbox3"
-    match app-id="strawberry"
+    match app-id="org.strawberrymusicplayer.strawberry"
+    match app-id="org.gnome.Evince"
     match title="Settings"
     match title="New Tab"
-    match app-id="org.gnome.Evince"
     // match app-id="libreoffice-writer" (can't make my mind up on if it looks good or not)
     // match app-id="steam" (jank with certain games)
 
